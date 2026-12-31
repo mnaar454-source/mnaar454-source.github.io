@@ -6,13 +6,860 @@
     <title>MNAAR | AI &amp; ML Developer Portfolio</title>
     <meta name="description" content="MNAAR, B.Tech CSE (AI & ML) student at Quantum University. Deep learning, machine learning, web and data analysis projects." />
     <meta name="theme-color" content="#08080d" />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-  </head>
+  <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<link rel="preload" as="image" href="images/ct-hero.webp"/>
+<link rel="preload" as="image" href="images/kidney-samples.webp"/>
+<header class="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-ink/75 backdrop-blur-xl">
+<div class="h-0.5 origin-left bg-gradient-to-r from-violet to-azure">
+</div>
+<nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
+<a href="#home" class="font-display text-xl font-bold">MNAAR<span class="text-violet">.</span>
+</a>
+<div class="hidden gap-7 text-sm md:flex">
+<a href="#about" class="capitalize transition hover:text-white text-mist ">about</a>
+<a href="#projects" class="capitalize transition hover:text-white text-mist ">projects</a>
+<a href="#skills" class="capitalize transition hover:text-white text-mist ">skills</a>
+<a href="#education" class="capitalize transition hover:text-white text-mist ">education</a>
+<a href="#github" class="capitalize transition hover:text-white text-mist ">GitHub</a>
+<a href="#contact" class="capitalize transition hover:text-white text-mist ">contact</a>
+</div>
+<button class="p-2 md:hidden" aria-expanded="false" aria-label="Toggle menu">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
+<line x1="4" x2="20" y1="12" y2="12">
+</line>
+<line x1="4" x2="20" y1="6" y2="6">
+</line>
+<line x1="4" x2="20" y1="18" y2="18">
+</line>
+</svg>
+</button>
+</nav>
+<div id="mobile" hidden class="bg-ink md:hidden">
+<div class="flex flex-col px-5 pb-4">
+<a href="#about" class="py-3 capitalize text-mist">about</a>
+<a href="#projects" class="py-3 capitalize text-mist">projects</a>
+<a href="#skills" class="py-3 capitalize text-mist">skills</a>
+<a href="#education" class="py-3 capitalize text-mist">education</a>
+<a href="#github" class="py-3 capitalize text-mist">GitHub</a>
+<a href="#contact" class="py-3 capitalize text-mist">contact</a>
+</div>
+</div>
+</header>
+<main>
+<section id="home" class="mx-auto grid min-h-svh max-w-6xl items-center gap-14 px-5 pt-28 pb-16 lg:grid-cols-[1.2fr_.8fr]">
+<div>
+<p class="flex items-center gap-2 font-mono text-sm text-mist">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin">
+<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+</path>
+<circle cx="12" cy="10" r="3">
+</circle>
+</svg> Saharanpur, India</p>
+<h1 class="mt-5 font-display text-5xl font-bold tracking-tight sm:text-7xl">Hi, I&#x27;m <span class="text-gradient">MNAAR.</span>
+</h1>
+<p class="mt-4 text-lg font-medium sm:text-xl">AI &amp; ML Enthusiast | Aspiring Developer | Tech Explorer</p>
+<div class="mt-3 h-7 font-mono text-violet" aria-hidden="true">
+<span class="inline-block">&gt; AI &amp; ML Enthusiast_</span>
+</div>
+<p class="mt-5 max-w-xl leading-relaxed text-mist">Exploring Artificial Intelligence, Building Intelligent Solutions, and Turning Ideas into Reality Through Code.</p>
+<div class="mt-8 flex flex-wrap gap-3">
+<a href="#projects" class="btn btn-primary">Explore My Projects <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right">
+<path d="M5 12h14">
+</path>
+<path d="m12 5 7 7-7 7">
+</path>
+</svg>
+</a>
+<a href="https://github.com/mnaar454-source" target="_blank" rel="noreferrer" class="btn btn-ghost">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> View GitHub</a>
+<a href="resume.pdf" download class="btn btn-ghost">Download Resume</a>
+<a href="#contact" class="btn btn-ghost">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send">
+<path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z">
+</path>
+<path d="m21.854 2.147-10.94 10.939">
+</path>
+</svg> Let&#x27;s Connect</a>
+</div>
+</div>
+<a href="#projects" class="glass mx-auto block w-full max-w-sm rounded-3xl p-4 shadow-[0_0_80px_-20px_rgb(139_92_246/.55)]">
+<p class="mb-3 flex justify-between font-mono text-xs text-mist">
+<span>featured project</span>
+<span>InceptionV3</span>
+</p>
+<div class="relative overflow-hidden rounded-2xl bg-black">
+<img src="images/ct-hero.webp" alt="Kidney CT slice from the project dataset" class="aspect-square w-full object-contain"/>
+<span class="scanline absolute inset-x-0 h-px bg-violet shadow-[0_0_18px_4px_rgb(139_92_246/.7)]">
+</span>
+</div>
+<ul class="mt-3 grid grid-cols-4 gap-2 text-center font-mono text-xs">
+<li class="rounded-lg border border-white/10 py-2">Cyst</li>
+<li class="rounded-lg border border-white/10 py-2">Normal</li>
+<li class="rounded-lg border border-white/10 py-2">Stone</li>
+<li class="rounded-lg border border-white/10 py-2">Tumor</li>
+</ul>
+</a>
+</section>
+<section id="about" class="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+<div class="">
+<p class="font-mono text-sm text-violet">About me</p>
+<h2 class="mt-2 max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-5xl">Learning AI by building with it</h2>
+</div>
+<div class="mt-12">
+<div class="grid gap-8 lg:grid-cols-2">
+<div class="space-y-4 leading-relaxed text-mist">
+<p>I&#x27;m <strong class="text-white">MNAAR</strong>, a B.Tech Computer Science and Engineering student specialising in <strong class="text-white">Artificial Intelligence and Machine Learning</strong> at Quantum University.</p>
+<p>I&#x27;m interested in artificial intelligence, machine learning, programming, data analytics and web development. I learn best by doing: academic projects, hands-on experiments and improving one version after another.</p>
+<p>I want my work to move from a notebook to something a person can open and try.</p>
+</div>
+<div class="grid gap-4">
+<div class="glass flex gap-4 rounded-2xl p-5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brain-circuit shrink-0 text-violet">
+<path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z">
+</path>
+<path d="M9 13a4.5 4.5 0 0 0 3-4">
+</path>
+<path d="M6.003 5.125A3 3 0 0 0 6.401 6.5">
+</path>
+<path d="M3.477 10.896a4 4 0 0 1 .585-.396">
+</path>
+<path d="M6 18a4 4 0 0 1-1.967-.516">
+</path>
+<path d="M12 13h4">
+</path>
+<path d="M12 18h6a2 2 0 0 1 2 2v1">
+</path>
+<path d="M12 8h8">
+</path>
+<path d="M16 8V5a2 2 0 0 1 2-2">
+</path>
+<circle cx="16" cy="13" r=".5">
+</circle>
+<circle cx="18" cy="3" r=".5">
+</circle>
+<circle cx="20" cy="21" r=".5">
+</circle>
+<circle cx="20" cy="8" r=".5">
+</circle>
+</svg>
+<div>
+<h3 class="font-display font-bold">AI &amp; Machine Learning</h3>
+<p class="mt-1 text-sm text-mist">My central focus: machine learning, deep learning and image classification.</p>
+</div>
+</div>
+<div class="glass flex gap-4 rounded-2xl p-5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe shrink-0 text-violet">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20">
+</path>
+<path d="M2 12h20">
+</path>
+</svg>
+<div>
+<h3 class="font-display font-bold">Web Development</h3>
+<p class="mt-1 text-sm text-mist">Turning ideas and models into pages and apps people can use.</p>
+</div>
+</div>
+<div class="glass flex gap-4 rounded-2xl p-5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column shrink-0 text-violet">
+<path d="M3 3v16a2 2 0 0 0 2 2h16">
+</path>
+<path d="M18 17V9">
+</path>
+<path d="M13 17V5">
+</path>
+<path d="M8 17v-3">
+</path>
+</svg>
+<div>
+<h3 class="font-display font-bold">Data Analytics</h3>
+<p class="mt-1 text-sm text-mist">Reading data through statistics and visualisation.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="projects" class="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+<div class="">
+<p class="font-mono text-sm text-violet">Projects</p>
+<h2 class="mt-2 max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-5xl">Things I&#x27;ve built</h2>
+<p class="mt-4 max-w-2xl leading-relaxed text-mist">Academic and GitHub projects, with the code open to read.</p>
+</div>
+<div class="mt-12">
+<div class="">
+<article class="rounded-3xl bg-gradient-to-br from-violet/70 via-white/10 to-azure/70 p-px shadow-[0_0_100px_-35px_rgb(139_92_246/.8)]">
+<div class="grid gap-8 rounded-3xl bg-coal p-5 sm:p-8 lg:grid-cols-2">
+<div>
+<div class="flex flex-wrap gap-2" role="group" aria-label="Project preview">
+<button aria-pressed="true" class="rounded-full px-3 py-1.5 text-xs bg-violet text-white">CT samples</button>
+<button aria-pressed="false" class="rounded-full px-3 py-1.5 text-xs bg-white/5 text-mist">Class balance</button>
+<button aria-pressed="false" class="rounded-full px-3 py-1.5 text-xs bg-white/5 text-mist">Confusion matrix</button>
+</div>
+<div class="mt-4 flex aspect-[4/3] items-center justify-center overflow-hidden rounded-2xl bg-white p-2">
+<img src="images/kidney-samples.webp" alt="Sample kidney CT images for each of the four classes" class="max-h-full max-w-full object-contain"/>
+</div>
+<p class="mt-2 text-xs text-mist">Images from the Kaggle &quot;CT KIDNEY DATASET: Normal-Cyst-Tumor and Stone&quot; (nazmul0087).</p>
+</div>
+<div class="space-y-5">
+<p class="font-mono text-xs text-violet">Project 01 · Featured</p>
+<h3 class="font-display text-2xl font-bold sm:text-3xl">Kidney Disease Detection Using InceptionV3</h3>
+<p class="leading-relaxed text-mist">A deep learning medical image classifier, built in my B.Tech CSE (AI-ML) learning journey, that uses transfer learning with InceptionV3 to sort kidney CT images into four classes through a Streamlit app.</p>
+<ul class="space-y-2 text-sm">
+<li class="flex gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check shrink-0 text-azure">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="m9 12 2 2 4-4">
+</path>
+</svg>Deep learning-based image classification</li>
+<li class="flex gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check shrink-0 text-azure">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="m9 12 2 2 4-4">
+</path>
+</svg>Pre-trained InceptionV3 architecture</li>
+<li class="flex gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check shrink-0 text-azure">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="m9 12 2 2 4-4">
+</path>
+</svg>Image preprocessing and prediction</li>
+<li class="flex gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check shrink-0 text-azure">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="m9 12 2 2 4-4">
+</path>
+</svg>Interactive Streamlit application</li>
+<li class="flex gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check shrink-0 text-azure">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="m9 12 2 2 4-4">
+</path>
+</svg>Four-class kidney CT image classification</li>
+</ul>
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Python</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">TensorFlow</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Keras</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">InceptionV3</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">CNN</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Deep Learning</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Transfer Learning</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Streamlit</li>
+</ul>
+<p class="flex gap-3 rounded-xl border border-amber-400/30 bg-amber-400/10 p-3 text-sm text-amber-100">
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert shrink-0">
+<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3">
+</path>
+<path d="M12 9v4">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>Academic research and decision-support prototype only. Not intended to provide medical diagnosis.</p>
+<div class="flex flex-wrap gap-3">
+<a href="https://kidney-disease-app-wbhetyrmwmjxm6m5fjq7ni.streamlit.app/" target="_blank" rel="noreferrer" class="btn btn-primary">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link">
+<path d="M15 3h6v6">
+</path>
+<path d="M10 14 21 3">
+</path>
+<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6">
+</path>
+</svg> Live demo</a>
+<a href="https://github.com/mnaar454-source/kidney-disease-app" target="_blank" rel="noreferrer" class="btn btn-ghost">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> GitHub repository</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+<div class="h-full">
+<article class="glass group flex h-full flex-col overflow-hidden rounded-3xl hover:border-violet/50">
+<div class="aspect-video overflow-hidden bg-white">
+<img src="images/phishing-wordcloud.webp" alt="Word cloud of tokens found in phishing URLs, from the project notebook" loading="lazy" class="h-full w-full object-contain transition duration-500 group-hover:scale-105"/>
+</div>
+<div class="flex flex-1 flex-col gap-4 p-5">
+<h3 class="font-display text-xl font-bold">Phishing Website Detection</h3>
+<p class="text-sm leading-relaxed text-mist">Classifies website URLs as legitimate or phishing using text features from the URL, to support awareness of online security threats.</p>
+<ul class="list-disc space-y-1 pl-5 text-sm marker:text-violet">
+<li>URL tokenising and stemming</li>
+<li>Count Vectorizer features</li>
+<li>Logistic Regression and Multinomial Naive Bayes</li>
+</ul>
+<div class="mt-auto space-y-4">
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Python</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Pandas</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">NumPy</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Scikit-learn</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Matplotlib</li>
+</ul>
+<div class="flex flex-wrap gap-2">
+<a href="https://github.com/mnaar454-source/phishing-website-detection" target="_blank" rel="noreferrer" class="btn btn-ghost">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Code</a>
+<a href="https://mnaar454-source.github.io/phishing-website-detection/" target="_blank" rel="noreferrer" class="btn btn-primary">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link">
+<path d="M15 3h6v6">
+</path>
+<path d="M10 14 21 3">
+</path>
+<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6">
+</path>
+</svg> Live website</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="h-full">
+<article class="glass group flex h-full flex-col overflow-hidden rounded-3xl hover:border-violet/50">
+<div class="aspect-video overflow-hidden bg-white">
+<img src="images/ngo.webp" alt="Home screen of the InAmigos Foundation awareness website" loading="lazy" class="h-full w-full object-contain transition duration-500 group-hover:scale-105"/>
+</div>
+<div class="flex flex-1 flex-col gap-4 p-5">
+<h3 class="font-display text-xl font-bold">NGO Awareness Website</h3>
+<p class="text-sm leading-relaxed text-mist">A responsive awareness page for InAmigos Foundation that presents its social causes and activities and invites community participation.</p>
+<ul class="list-disc space-y-1 pl-5 text-sm marker:text-violet">
+<li>Responsive interface</li>
+<li>Structured sections and navigation</li>
+<li>Built during an internship task</li>
+</ul>
+<div class="mt-auto space-y-4">
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">HTML</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">CSS</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">JavaScript</li>
+</ul>
+<div class="flex flex-wrap gap-2">
+<a href="https://github.com/mnaar454-source/NGO-AWARENESS-WEBPAGE" target="_blank" rel="noreferrer" class="btn btn-ghost">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Code</a>
+<a href="https://mnaar454-source.github.io/NGO-AWARENESS-WEBPAGE/" target="_blank" rel="noreferrer" class="btn btn-primary">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link">
+<path d="M15 3h6v6">
+</path>
+<path d="M10 14 21 3">
+</path>
+<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6">
+</path>
+</svg> Live website</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="h-full">
+<article class="glass group flex h-full flex-col overflow-hidden rounded-3xl hover:border-violet/50">
+<div class="aspect-video overflow-hidden bg-white">
+<img src="images/marks-eda.webp" alt="Histogram of mathematics scores from the project notebook" loading="lazy" class="h-full w-full object-contain transition duration-500 group-hover:scale-105"/>
+</div>
+<div class="flex flex-1 flex-col gap-4 p-5">
+<h3 class="font-display text-xl font-bold">Student Marks Prediction</h3>
+<p class="text-sm leading-relaxed text-mist">A regression project that predicts a student&#x27;s mathematics score from demographic information and other exam scores, with a Streamlit interface.</p>
+<ul class="list-disc space-y-1 pl-5 text-sm marker:text-violet">
+<li>Exploratory data analysis</li>
+<li>Model comparison and evaluation</li>
+<li>Saved pipeline with Joblib</li>
+</ul>
+<div class="mt-auto space-y-4">
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Python</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Scikit-learn</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Pandas</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Plotly</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Streamlit</li>
+</ul>
+<div class="flex flex-wrap gap-2">
+<a href="https://github.com/mnaar454-source/Student_Marks_Prediction" target="_blank" rel="noreferrer" class="btn btn-ghost">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Code</a>
+<a href="https://studentmarksprediction-tfdrm6iwem2fcekwhk6jbr.streamlit.app/" target="_blank" rel="noreferrer" class="btn btn-primary">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link">
+<path d="M15 3h6v6">
+</path>
+<path d="M10 14 21 3">
+</path>
+<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6">
+</path>
+</svg> Live demo</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="glass mt-8 rounded-3xl p-6 sm:p-8">
+<p class="flex items-center gap-2 font-mono text-xs text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flask-conical">
+<path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2">
+</path>
+<path d="M8.5 2h7">
+</path>
+<path d="M7 16h10">
+</path>
+</svg> Academic collection</p>
+<h3 class="mt-2 font-display text-2xl font-bold">Python Data Analysis &amp; Statistical Projects</h3>
+<p class="mt-2 max-w-3xl text-sm leading-relaxed text-mist">A collection of Python-based academic exercises exploring data analysis, statistical concepts, probability distributions, data interpretation and visualisation.</p>
+<ol class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+<li class="rounded-2xl border border-white/10 p-4">
+<span class="font-mono text-xs text-azure">01</span>
+<p class="mt-1 text-sm font-medium">Data Description</p>
+</li>
+<li class="rounded-2xl border border-white/10 p-4">
+<span class="font-mono text-xs text-azure">02</span>
+<p class="mt-1 text-sm font-medium">Tips Collected at a Restaurant</p>
+</li>
+<li class="rounded-2xl border border-white/10 p-4">
+<span class="font-mono text-xs text-azure">03</span>
+<p class="mt-1 text-sm font-medium">Sales of Summer Clothes – August 2020</p>
+</li>
+<li class="rounded-2xl border border-white/10 p-4">
+<span class="font-mono text-xs text-azure">04</span>
+<p class="mt-1 text-sm font-medium">White Wine Quality Check</p>
+</li>
+<li class="rounded-2xl border border-white/10 p-4">
+<span class="font-mono text-xs text-azure">05</span>
+<p class="mt-1 text-sm font-medium">Indian Premier League Data Analysis</p>
+</li>
+<li class="rounded-2xl border border-white/10 p-4">
+<span class="font-mono text-xs text-azure">06</span>
+<p class="mt-1 text-sm font-medium">Probability Distribution Check</p>
+</li>
+<li class="rounded-2xl border border-white/10 p-4">
+<span class="font-mono text-xs text-azure">07</span>
+<p class="mt-1 text-sm font-medium">Q-Q Plot</p>
+</li>
+</ol>
+<div class="mt-6">
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Python</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Data Analysis</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Statistical Analysis</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Data Visualization</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="skills" class="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+<div class="">
+<p class="font-mono text-sm text-violet">Technical skills</p>
+<h2 class="mt-2 max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-5xl">What I work with</h2>
+</div>
+<div class="mt-12">
+<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
+<div class="glass rounded-2xl p-6 lg:col-span-3">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brain-circuit text-violet">
+<path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z">
+</path>
+<path d="M9 13a4.5 4.5 0 0 0 3-4">
+</path>
+<path d="M6.003 5.125A3 3 0 0 0 6.401 6.5">
+</path>
+<path d="M3.477 10.896a4 4 0 0 1 .585-.396">
+</path>
+<path d="M6 18a4 4 0 0 1-1.967-.516">
+</path>
+<path d="M12 13h4">
+</path>
+<path d="M12 18h6a2 2 0 0 1 2 2v1">
+</path>
+<path d="M12 8h8">
+</path>
+<path d="M16 8V5a2 2 0 0 1 2-2">
+</path>
+<circle cx="16" cy="13" r=".5">
+</circle>
+<circle cx="18" cy="3" r=".5">
+</circle>
+<circle cx="20" cy="21" r=".5">
+</circle>
+<circle cx="20" cy="8" r=".5">
+</circle>
+</svg>
+<h3 class="my-4 font-display text-lg font-bold">AI &amp; Machine Learning</h3>
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Machine Learning</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Deep Learning</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">InceptionV3</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Transfer Learning</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">CNN</li>
+</ul>
+</div>
+<div class="glass rounded-2xl p-6 lg:col-span-3">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml text-violet">
+<path d="m18 16 4-4-4-4">
+</path>
+<path d="m6 8-4 4 4 4">
+</path>
+<path d="m14.5 4-5 16">
+</path>
+</svg>
+<h3 class="my-4 font-display text-lg font-bold">Programming</h3>
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Python</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">C</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">C++</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">JavaScript</li>
+</ul>
+</div>
+<div class="glass rounded-2xl p-6 lg:col-span-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column text-violet">
+<path d="M3 3v16a2 2 0 0 0 2 2h16">
+</path>
+<path d="M18 17V9">
+</path>
+<path d="M13 17V5">
+</path>
+<path d="M8 17v-3">
+</path>
+</svg>
+<h3 class="my-4 font-display text-lg font-bold">Data Analytics</h3>
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Python Data Analysis</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Statistical Analysis</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Power BI</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Data Visualization</li>
+</ul>
+</div>
+<div class="glass rounded-2xl p-6 lg:col-span-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe text-violet">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20">
+</path>
+<path d="M2 12h20">
+</path>
+</svg>
+<h3 class="my-4 font-display text-lg font-bold">Web Development</h3>
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">HTML</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">CSS</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">JavaScript</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">React</li>
+</ul>
+</div>
+<div class="glass rounded-2xl p-6 lg:col-span-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench text-violet">
+<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+</path>
+</svg>
+<h3 class="my-4 font-display text-lg font-bold">Tools</h3>
+<ul class="flex flex-wrap gap-2">
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Streamlit</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">TensorFlow</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">Keras</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">MySQL</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">GitHub</li>
+<li class="rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-mist">VS Code</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="education" class="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+<div class="">
+<p class="font-mono text-sm text-violet">Education</p>
+<h2 class="mt-2 max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-5xl">Academic timeline</h2>
+</div>
+<div class="mt-12">
+<ol class="border-l border-violet/40">
+<li class="relative pl-8">
+<span class="absolute -left-4 rounded-full bg-violet p-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap">
+<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z">
+</path>
+<path d="M22 10v6">
+</path>
+<path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5">
+</path>
+</svg>
+</span>
+<div class="glass rounded-2xl p-6">
+<p class="font-mono text-xs text-azure">2025 – 2029</p>
+<h3 class="mt-2 font-display text-xl font-bold">B.Tech — Computer Science and Engineering (AI &amp; ML)</h3>
+<p class="text-mist">Quantum University</p>
+<ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-mist marker:text-violet">
+<li>Core study in artificial intelligence and machine learning</li>
+<li>Subjects in practice: machine learning, deep learning, data analysis and statistics</li>
+<li>Practical project development alongside coursework</li>
+</ul>
+</div>
+</li>
+</ol>
+</div>
+</section>
+<section id="learning" class="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+<div class="">
+<p class="font-mono text-sm text-violet">Learning &amp; certifications</p>
+<h2 class="mt-2 max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-5xl">Training and internships</h2>
+</div>
+<div class="mt-12">
+<div class="grid gap-5 md:grid-cols-2">
+<div class="glass rounded-2xl p-6">
+<p class="flex items-center gap-2 font-mono text-xs text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award">
+<path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+</path>
+<circle cx="12" cy="8" r="6">
+</circle>
+</svg> Internship</p>
+<h3 class="mt-3 font-display text-lg font-bold">AI Web Development Virtual Internship</h3>
+<p class="text-sm text-azure">InAmigos Foundation · via Internshala</p>
+<p class="mt-2 text-sm text-mist">Built the NGO awareness webpage as Task 1.</p>
+<a href="https://github.com/mnaar454-source/NGO-AWARENESS-WEBPAGE#readme" target="_blank" rel="noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm">Project notes <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right">
+<path d="M7 7h10v10">
+</path>
+<path d="M7 17 17 7">
+</path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section id="github" class="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+<div class="">
+<p class="font-mono text-sm text-violet">GitHub</p>
+<h2 class="mt-2 max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-5xl">My repositories</h2>
+<p class="mt-4 max-w-2xl leading-relaxed text-mist">A saved list of my public repositories.</p>
+</div>
+<div class="mt-12">
+<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<div class="glass flex flex-col rounded-2xl p-5">
+<h3 class="flex gap-2 font-mono text-sm break-all">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder shrink-0 text-violet">
+<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z">
+</path>
+</svg>kidney-disease-app</h3>
+<p class="mt-3 flex-1 text-sm text-mist">Kidney disease detection from CT images using InceptionV3 and Streamlit</p>
+<p class="mt-4 text-xs text-azure">Jupyter Notebook</p>
+<div class="mt-3 flex gap-4 text-sm">
+<a href="https://github.com/mnaar454-source/kidney-disease-app" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Repository</a>
+<a href="https://github.com/mnaar454-source/kidney-disease-app#readme" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open">
+<path d="M12 7v14">
+</path>
+<path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z">
+</path>
+</svg> README</a>
+</div>
+</div>
+<div class="glass flex flex-col rounded-2xl p-5">
+<h3 class="flex gap-2 font-mono text-sm break-all">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder shrink-0 text-violet">
+<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z">
+</path>
+</svg>Student_Marks_Prediction</h3>
+<p class="mt-3 flex-1 text-sm text-mist">Machine learning project that predicts students&#x27; mathematics scores</p>
+<p class="mt-4 text-xs text-azure">Jupyter Notebook</p>
+<div class="mt-3 flex gap-4 text-sm">
+<a href="https://github.com/mnaar454-source/Student_Marks_Prediction" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Repository</a>
+<a href="https://github.com/mnaar454-source/Student_Marks_Prediction#readme" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open">
+<path d="M12 7v14">
+</path>
+<path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z">
+</path>
+</svg> README</a>
+</div>
+</div>
+<div class="glass flex flex-col rounded-2xl p-5">
+<h3 class="flex gap-2 font-mono text-sm break-all">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder shrink-0 text-violet">
+<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z">
+</path>
+</svg>phishing-website-detection</h3>
+<p class="mt-3 flex-1 text-sm text-mist">Phishing website detection with machine learning</p>
+<p class="mt-4 text-xs text-azure">Jupyter Notebook</p>
+<div class="mt-3 flex gap-4 text-sm">
+<a href="https://github.com/mnaar454-source/phishing-website-detection" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Repository</a>
+<a href="https://github.com/mnaar454-source/phishing-website-detection#readme" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open">
+<path d="M12 7v14">
+</path>
+<path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z">
+</path>
+</svg> README</a>
+</div>
+</div>
+<div class="glass flex flex-col rounded-2xl p-5">
+<h3 class="flex gap-2 font-mono text-sm break-all">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder shrink-0 text-violet">
+<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z">
+</path>
+</svg>NGO-AWARENESS-WEBPAGE</h3>
+<p class="mt-3 flex-1 text-sm text-mist">NGO awareness webpage</p>
+<p class="mt-4 text-xs text-azure">HTML</p>
+<div class="mt-3 flex gap-4 text-sm">
+<a href="https://github.com/mnaar454-source/NGO-AWARENESS-WEBPAGE" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Repository</a>
+<a href="https://github.com/mnaar454-source/NGO-AWARENESS-WEBPAGE#readme" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open">
+<path d="M12 7v14">
+</path>
+<path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z">
+</path>
+</svg> README</a>
+</div>
+</div>
+<div class="glass flex flex-col rounded-2xl p-5">
+<h3 class="flex gap-2 font-mono text-sm break-all">
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder shrink-0 text-violet">
+<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z">
+</path>
+</svg>mnaar454-source</h3>
+<p class="mt-3 flex-1 text-sm text-mist">GitHub profile README</p>
+<p class="mt-4 text-xs text-azure">Documentation</p>
+<div class="mt-3 flex gap-4 text-sm">
+<a href="https://github.com/mnaar454-source/mnaar454-source" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Repository</a>
+<a href="https://github.com/mnaar454-source/mnaar454-source#readme" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:text-violet">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open">
+<path d="M12 7v14">
+</path>
+<path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z">
+</path>
+</svg> README</a>
+</div>
+</div>
+</div>
+<a href="https://github.com/mnaar454-source" target="_blank" rel="noreferrer" class="btn btn-ghost mt-8">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg> Visit my GitHub profile</a>
+</div>
+</section>
+<section id="contact" class="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+<div class="">
+<p class="font-mono text-sm text-violet">Contact</p>
+<h2 class="mt-2 max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-5xl">Have an Idea? Let&#x27;s Build Something Together.</h2>
+</div>
+<div class="mt-12">
+<div class="grid gap-8 lg:grid-cols-[.8fr_1.2fr]">
+<div class="space-y-3">
+<a href="mailto:mnaar454@gmail.com" target="_blank" rel="noreferrer" class="glass flex items-center gap-3 rounded-2xl p-4 hover:border-violet/50">
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail text-violet">
+<rect width="20" height="16" x="2" y="4" rx="2">
+</rect>
+<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7">
+</path>
+</svg>
+<span class="break-all">mnaar454@gmail.com</span>
+</a>
+<a href="https://github.com/mnaar454-source" target="_blank" rel="noreferrer" class="glass flex items-center gap-3 rounded-2xl p-4 hover:border-violet/50">
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github text-violet">
+<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+</path>
+<path d="M9 18c-4.51 2-5-2-7-2">
+</path>
+</svg>
+<span class="break-all">mnaar454-source</span>
+</a>
+<a href="https://www.linkedin.com/in/mnaar-397996381" target="_blank" rel="noreferrer" class="glass flex items-center gap-3 rounded-2xl p-4 hover:border-violet/50">
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin text-violet">
+<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+</path>
+<rect width="4" height="12" x="2" y="9">
+</rect>
+<circle cx="4" cy="4" r="2">
+</circle>
+</svg>
+<span class="break-all">LinkedIn</span>
+</a>
+</div>
+<div class="">
+<form class="glass grid gap-4 rounded-3xl p-6 sm:grid-cols-2">
+<label class="text-sm">Name<input required="" class="mt-1 w-full rounded-xl border border-white/10 bg-ink/60 px-4 py-3 text-sm outline-none focus:border-violet" name="name"/>
+</label>
+<label class="text-sm">Your email<input type="email" required="" class="mt-1 w-full rounded-xl border border-white/10 bg-ink/60 px-4 py-3 text-sm outline-none focus:border-violet" name="email"/>
+</label>
+<label class="text-sm sm:col-span-2">Message<textarea name="message" rows="5" required="" class="mt-1 w-full rounded-xl border border-white/10 bg-ink/60 px-4 py-3 text-sm outline-none focus:border-violet">
+</textarea>
+</label>
+<button class="btn btn-primary justify-self-start">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send">
+<path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z">
+</path>
+<path d="m21.854 2.147-10.94 10.939">
+</path>
+</svg> Send message</button>
+<p role="status" class="self-center text-sm text-mist">
+</p>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-white/5 px-5 py-8 text-center text-sm text-mist">© 2026 MNAAR · Built with HTML, CSS and JavaScript</footer>
+</body>
 </html>
