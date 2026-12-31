@@ -7,8 +7,8 @@ export const profile = {
     'Exploring Artificial Intelligence, Building Intelligent Solutions, and Turning Ideas into Reality Through Code.',
   githubUser: 'mnaar454-source',
   github: 'https://github.com/mnaar454-source',
-  email: '',          // e.g. 'you@example.com'
-  linkedin: '',       // your full LinkedIn profile URL
+  email: 'mnaar454@gmail.com',          // e.g. 'you@example.com'
+  linkedin: 'www.linkedin.com/in/mnaar-397996381',       // your full LinkedIn profile URL
   formEndpoint: '',   // optional, e.g. a Formspree URL so the form sends directly
   socials: [],        // e.g. [{ label: 'Kaggle', url: 'https://...' }]
 }
